@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-feature-settings: "ss01", "cv11";
+  }
+}
+
+@layer components {
+  .section {
+    @apply mx-auto w-full max-w-6xl px-6 py-16 sm:py-20 md:py-24;
+  }
+  .section-title {
+    @apply font-display text-3xl sm:text-4xl md:text-5xl text-coffee-800 mb-3 tracking-tight;
+  }
+  .section-kicker {
+    @apply uppercase tracking-[0.25em] text-xs font-medium text-coffee-400 mb-3;
+  }
+}
